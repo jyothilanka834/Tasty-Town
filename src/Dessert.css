@@ -1,0 +1,200 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.dessert-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  padding: 30px 25px 100px;
+  font-family: Arial, sans-serif;
+}
+
+/* Dessert Heading */
+
+.dessert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.dessert-top h1 {
+  font-size: 32px;
+  color: #174d24;
+  margin-bottom: 7px;
+}
+
+.dessert-top p {
+  color: #777;
+  font-size: 15px;
+}
+
+/* Cart Display */
+
+.dessert-cart {
+  background: #e9f6eb;
+  color: #238b35;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Dessert Grid */
+
+.dessert-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 22px;
+}
+
+/* Dessert Card */
+
+.dessert-card {
+  background: white;
+  border-radius: 16px;
+  padding: 13px;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.06);
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.dessert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+/* Dessert Image */
+
+.dessert-card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 11px;
+  display: block;
+}
+
+/* Product Name */
+
+.dessert-card h2 {
+  font-size: 17px;
+  color: #222;
+  text-align: center;
+  margin: 18px 0 12px;
+  min-height: 38px;
+}
+
+/* Quantity */
+
+.dessert-quantity {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* Price and Add Button */
+
+.dessert-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.dessert-bottom strong {
+  font-size: 17px;
+  color: #174d24;
+}
+
+.dessert-bottom button {
+  background: white;
+  border: 1.5px solid #238b35;
+  color: #238b35;
+  padding: 9px 19px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dessert-bottom button:hover {
+  background: #238b35;
+  color: white;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .dessert-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+  .dessert-container {
+    padding: 22px 12px 100px;
+  }
+
+  .dessert-top {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 22px;
+  }
+
+  .dessert-top h1 {
+    font-size: 25px;
+  }
+
+  .dessert-top p {
+    font-size: 13px;
+  }
+
+  .dessert-cart {
+    font-size: 13px;
+    padding: 11px 15px;
+  }
+
+  .dessert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .dessert-card {
+    padding: 9px;
+  }
+
+  .dessert-card img {
+    height: 120px;
+  }
+
+  .dessert-card h2 {
+    font-size: 14px;
+    min-height: 34px;
+    margin: 12px 0 8px;
+  }
+
+  .dessert-quantity {
+    font-size: 11px;
+    margin-bottom: 13px;
+  }
+
+  .dessert-bottom strong {
+    font-size: 14px;
+  }
+
+  .dessert-bottom button {
+    padding: 7px 12px;
+    font-size: 11px;
+  }
+
+}

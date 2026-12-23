@@ -1,0 +1,98 @@
+
+.nonveg-container {
+  padding: 25px;
+  background: #fffafa;
+}
+
+.nonveg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.nonveg-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.nonveg-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+.nonveg-image {
+  position: relative;
+  height: 190px;
+}
+
+.nonveg-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nonveg-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #e53935;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.nonveg-details {
+  padding: 15px;
+}
+
+.nonveg-details h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.nonveg-details p {
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.nonveg-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nonveg-footer h3 {
+  color: #e53935;
+  font-size: 20px;
+  margin: 0;
+}
+
+.nonveg-footer button {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nonveg-footer button:hover {
+  background: #b71c1c;
+}
+
+@media (max-width: 900px) {
+  .nonveg-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .nonveg-grid {
+    grid-template-columns: 1fr;
+  }
+}
